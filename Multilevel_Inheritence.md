@@ -82,18 +82,18 @@ print("Age:", obj.getAge())
 
 print("Location:", obj.getLocation())
 ## Sample Output
-Enter name: Hafeel
+Enter name: Bairava
 
 Enter age: 18
 
-Enter location: Villupuram
+Enter location: Chennai
 
 
-Name: Hafeel
+Name: Bairava
 
 Age: 18
 
-Location: Villupuram
+Location: Chennai
 
 
 
